@@ -1,4 +1,4 @@
-If you wrote an example study that you'd like to share, please feel free to [Contact us](https://github.com/JATOS/JATOS/wiki/Contact_us) and we'll include it in this page!
+If you wrote an example study that you'd like to share, please feel free to [contact us](https://github.com/JATOS/JATOS/wiki/Contact_us) and we'll include it in this page!
 
 You can easily import/export study in JATOS. There is an 'Import Study' button in the header of each page and each study has an 'Export Study' button hidden under the 'More' button.
 
