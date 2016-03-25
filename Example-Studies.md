@@ -1,5 +1,9 @@
 If you wrote an example study that you'd like to share, please feel free to [contact us](https://github.com/JATOS/JATOS/wiki/Contact-us) and we'll include it in this page!
 
+Since JATOS cares mostly for the server side it gives you the freedom to use whatever technologies do work in browsers to use for your study code, e.g. HTML5 canvas, CSS3 or 3D graphics with WebGL. Also you can use browser-side JavaScript libraries or frameworks like [jQuery](https://jquery.com/), [AngularJS](https://angularjs.org/), [Bootstrap](http://getbootstrap.com/), [Highcharts](http://www.highcharts.com/) to build your study. Of course the same is true for CSS modules (e.g. [Pure.css](http://purecss.io/), [Material Design](http://www.google.com/design/spec/material-design/introduction.html)).
+
+These examples here are more a show case what you can do while using JATOS - but not so much what JATOS does itself (since JATOS doesn't cares for the client side).
+
 You can easily import/export study in JATOS. There is an 'Import Study' button in the header of each page and each study has an 'Export Study' button hidden under the 'More' button.
 
 <b>If you have trouble exporting a study and are using Safari, check [this troubleshooting tip](https://github.com/JATOS/JATOS/wiki/Troubleshooting#export-study-not-downloading-a-zip-in-safari-browsers).</b>
