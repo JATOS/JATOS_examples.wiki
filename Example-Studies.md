@@ -20,6 +20,8 @@ Shows some of the basic features of JATOS. The perfect place to start with JATOS
 
 [Download Basic Example study](https://github.com/JATOS/JATOS_examples/raw/master/examples/basic_example_study.zip)
 
+**Needs JATOS version 2.1.6 or newer**
+
 ## Go- / No-Go Task with jsPsych
 
 Standard Go- / No-Go experiment.
