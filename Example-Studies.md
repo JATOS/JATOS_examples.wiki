@@ -86,10 +86,18 @@ This is a variant of the [Snake game](https://en.wikipedia.org/wiki/Snake_(video
 
 [Download Snake Game example](https://github.com/JATOS/JATOS_examples/raw/master/examples/snake_game.zip)
 
-## Angling Risk Task Always Sunny
+## Angling Risk Task Always Sunny (using jsPsych)
 
 This is a study using **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)) taken from [expfactory.github.io](http://expfactory.github.io/). It's another example for how easy it is to use JATOS as a backend for jsPsych. 
 
-**Needs JATOS version 2.1.3 or newer**
+**Needs JATOS version 2.1.7 or newer**
 
 [Download Angling Risk Task Always Sunny](https://github.com/JATOS/JATOS_examples/raw/master/examples/angling_risk_task_always_sunny.zip)
+
+## Self Regulation Survey (from The Experiment Factory)
+
+This is an example for standard questionnaire as done by [expfactory.github.io](http://expfactory.github.io/).
+
+**Needs JATOS version 2.1.7 or newer**
+
+[Download Self Regulation Survey](https://github.com/JATOS/JATOS_examples/raw/master/examples/self_regulation_survey.zip)
