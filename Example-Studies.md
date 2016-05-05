@@ -90,6 +90,8 @@ This is a variant of the [Snake game](https://en.wikipedia.org/wiki/Snake_(video
 
 This is a study using **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)) taken from [expfactory.github.io](http://expfactory.github.io/). It's another example for how easy it is to use JATOS as a backend for jsPsych. 
 
+> In this task, you will participate in a fishing tournament. During this tournament you will play a fishing game for multiple rounds. Each round, you will see a lake which has many fish in it. Your goal is to catch as many fish as possible.
+
 **Needs JATOS version 2.1.7 or newer**
 
 [Download Angling Risk Task Always Sunny](https://github.com/JATOS/JATOS_examples/raw/master/examples/angling_risk_task_always_sunny.zip)
