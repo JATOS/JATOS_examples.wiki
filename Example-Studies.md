@@ -110,4 +110,4 @@ This classical arcade game is an example for a game made with the Phaser framewo
 
 **Needs JATOS version 2.1.7 or newer**
 
-[Download Invaders Game](https://github.com/JATOS/JATOS_examples/raw/master/examples/invaders_game.zip)
+[Download Invaders Game](https://github.com/JATOS/JATOS_examples/raw/master/examples/invaders_with_phaser.zip)
