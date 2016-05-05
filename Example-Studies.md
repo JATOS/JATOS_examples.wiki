@@ -103,3 +103,11 @@ This is an example for standard questionnaire as done by [expfactory.github.io](
 **Needs JATOS version 2.1.7 or newer**
 
 [Download Self Regulation Survey](https://github.com/JATOS/JATOS_examples/raw/master/examples/self_regulation_survey.zip)
+
+## Invaders Game (with Phaser framework)
+
+This classical arcade game is an example for a game made with the Phaser framework ([phaser.io](http://phaser.io/)). It is taken from their examples at [github.com/photonstorm/phaser-examples](https://github.com/photonstorm/phaser-examples).
+
+**Needs JATOS version 2.1.7 or newer**
+
+[Download Invaders Game](https://github.com/JATOS/JATOS_examples/raw/master/examples/invaders_game.zip)
