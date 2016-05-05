@@ -85,3 +85,11 @@ This is a variant of the [Snake game](https://en.wikipedia.org/wiki/Snake_(video
 **Needs JATOS version 2.1.3 or newer**
 
 [Download Snake Game example](https://github.com/JATOS/JATOS_examples/raw/master/examples/snake_game.zip)
+
+## Angling Risk Task Always Sunny
+
+This is a study using **jsPsych** library ([www.jspsych.org]) taken from [[expfactory.github.io]]. It's another example how easy it is to use JATOS as a backend for jsPsych. 
+
+**Needs JATOS version 2.1.8 or newer**
+
+[Download Angling Risk Task Always Sunny](https://github.com/JATOS/JATOS_examples/raw/master/examples/angling_risk_task_always_sunny.zip)
