@@ -114,7 +114,7 @@ This classical arcade game is an example for a game made with the Phaser framewo
 
 ## Perceptual Metacognition (using psyTurk)
 
-This is a study using **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)) taken from [expfactory.github.io](http://expfactory.github.io/).
+This is a standard visual metacognition task. It is uses the **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)) and is taken from [expfactory.github.io](http://expfactory.github.io/).
 
 **Needs JATOS version 2.1.7 or newer**
 
