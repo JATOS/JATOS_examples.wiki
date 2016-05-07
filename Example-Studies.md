@@ -112,7 +112,7 @@ This classical arcade game is an example for a game made with the Phaser framewo
 
 [Download Invaders Game](https://github.com/JATOS/JATOS_examples/raw/master/examples/invaders_with_phaser.zip)
 
-## Perceptual Metacognition (using psyTurk)
+## Perceptual Metacognition (using jsPsych)
 
 This is a standard visual metacognition task. It is uses the **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)) and is taken from [expfactory.github.io](http://expfactory.github.io/).
 
