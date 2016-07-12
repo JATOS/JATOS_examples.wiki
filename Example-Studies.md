@@ -122,7 +122,7 @@ This is a standard visual metacognition task. It is uses the **jsPsych** library
 
 ## Poatato Compass (using interact.js)
 
-Example how to use interact.js (http://interactjs.io/) to achieve draggable elements.
+Example how to use interact.js (http://interactjs.io/) to achieve draggable elements (drag & drop).
 
 **Needs JATOS version 2.1.7 or newer**
 
