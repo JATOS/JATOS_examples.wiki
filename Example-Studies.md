@@ -1,5 +1,7 @@
 If you wrote an example study that you'd like to share, please feel free to [contact us](https://github.com/JATOS/JATOS/wiki/Contact-us) and we'll include it in this page!
 
+At the bottom of the page is a section of [group study examples](Group Study Examples).
+
 Since JATOS cares mostly for the server side it gives you the freedom to use in your study code whatever technologies work in browsers (e.g. HTML5 canvas, CSS3 or 3D graphics with WebGL). Additionally browser-side JavaScript libraries or frameworks like [jQuery](https://jquery.com/), [AngularJS](https://angularjs.org/), [Bootstrap](http://getbootstrap.com/), [Highcharts](http://www.highcharts.com/) or [jsPsych](http://www.jspsych.org/) are possible and will smooth out your path to quick and easy development. Of course the same is true for CSS modules (e.g. [Pure.css](http://purecss.io/), [Material Design](http://www.google.com/design/spec/material-design/introduction.html)).
 
 These examples here are mainly a showcase for what JATOS can do for you while you are writing your studies (like easy import/export, safe results storing and presentation, messaging in group studies). They are not meant to show what JATOS itself does (since JATOS doesn't care for the browser side).
@@ -70,22 +72,6 @@ An example of a (slightly different) use of JATOS. Here, we're not collecting pa
 
 [Download Data Visualization example](https://github.com/JATOS/JATOS_examples/raw/master/examples/data_visualization_-_example.zip)
 
-## Prisoner's Dilemma Group Study Example 
-
-This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/wiki/Prisoner%27s_dilemma) to show the group study feature of JATOS where two workers interact with each other in the same study run.
-
-**Needs JATOS version 2.1.1 or newer**
-
-[Download Prisoner's Dilemma example](https://github.com/JATOS/JATOS_examples/raw/master/examples/prisoner's_dilemma.zip)
-
-## Snake Group Study Example 
-
-This is a variant of the [Snake game](https://en.wikipedia.org/wiki/Snake_(video_game)) in which one can play against several other players to show the group study feature of JATOS where several workers interact with each other in the same study run.
-
-**Needs JATOS version 2.1.3 or newer**
-
-[Download Snake Game example](https://github.com/JATOS/JATOS_examples/raw/master/examples/snake_game.zip)
-
 ## Angling Risk Task Always Sunny (using jsPsych)
 
 This is a study using **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)) taken from [expfactory.github.io](http://expfactory.github.io/). It's another example for how easy it is to use JATOS as a backend for jsPsych. 
@@ -127,3 +113,30 @@ Example how to use interact.js (http://interactjs.io/) to achieve draggable elem
 **Needs JATOS version 2.1.7 or newer**
 
 [Download Poatato Compass Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/potato_compass.zip)
+
+
+# Group Study Examples
+
+## Prisoner's Dilemma
+
+This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/wiki/Prisoner%27s_dilemma) to show the group study feature of JATOS where two workers interact with each other in the same study run.
+
+**Needs JATOS version 2.1.1 or newer**
+
+[Download Prisoner's Dilemma example](https://github.com/JATOS/JATOS_examples/raw/master/examples/prisoner's_dilemma.zip)
+
+## Snake
+
+This is a variant of the [Snake game](https://en.wikipedia.org/wiki/Snake_(video_game)) in which one can play against several other players to show the group study feature of JATOS where several workers interact with each other in the same study run.
+
+**Needs JATOS version 2.1.3 or newer**
+
+[Download Snake Game example](https://github.com/JATOS/JATOS_examples/raw/master/examples/snake_game.zip)
+
+## Group Chat
+
+Let members of a group study talk to each other: Here is a chat example.
+
+**Needs JATOS version 2.1.12 or newer**
+
+[Download Group Chat example](https://github.com/JATOS/JATOS_examples/raw/master/examples/group_chat.zip)
