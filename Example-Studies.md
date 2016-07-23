@@ -1,6 +1,6 @@
 If you wrote an example study that you'd like to share, please feel free to [contact us](https://github.com/JATOS/JATOS/wiki/Contact-us) and we'll include it in this page!
 
-At the bottom of the page is a section of [group study examples](Group Study Examples).
+At the bottom of the page is a section of [group study examples](Example-Studies#group-study-examples).
 
 Since JATOS cares mostly for the server side it gives you the freedom to use in your study code whatever technologies work in browsers (e.g. HTML5 canvas, CSS3 or 3D graphics with WebGL). Additionally browser-side JavaScript libraries or frameworks like [jQuery](https://jquery.com/), [AngularJS](https://angularjs.org/), [Bootstrap](http://getbootstrap.com/), [Highcharts](http://www.highcharts.com/) or [jsPsych](http://www.jspsych.org/) are possible and will smooth out your path to quick and easy development. Of course the same is true for CSS modules (e.g. [Pure.css](http://purecss.io/), [Material Design](http://www.google.com/design/spec/material-design/introduction.html)).
 
@@ -117,6 +117,14 @@ Example how to use interact.js (http://interactjs.io/) to achieve draggable elem
 
 # Group Study Examples
 
+## Group Chat
+
+Let members of a group study talk to each other: Here is a chat example.
+
+**Needs JATOS version 2.1.12 or newer**
+
+[Download Group Chat example](https://github.com/JATOS/JATOS_examples/raw/master/examples/group_chat.zip)
+
 ## Prisoner's Dilemma
 
 This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/wiki/Prisoner%27s_dilemma) to show the group study feature of JATOS where two workers interact with each other in the same study run.
@@ -132,11 +140,3 @@ This is a variant of the [Snake game](https://en.wikipedia.org/wiki/Snake_(video
 **Needs JATOS version 2.1.3 or newer**
 
 [Download Snake Game example](https://github.com/JATOS/JATOS_examples/raw/master/examples/snake_game.zip)
-
-## Group Chat
-
-Let members of a group study talk to each other: Here is a chat example.
-
-**Needs JATOS version 2.1.12 or newer**
-
-[Download Group Chat example](https://github.com/JATOS/JATOS_examples/raw/master/examples/group_chat.zip)
