@@ -102,6 +102,8 @@ This is a study using **jsPsych** library ([www.jspsych.org](http://www.jspsych.
 
 This is an example for standard questionnaire as done by [expfactory.github.io](http://expfactory.github.io/).
 
+[[images/Screenshot_selfRegulationSurvey.png|height=300px]]
+
 **Needs JATOS version 2.1.7 or newer**
 
 [Download Self Regulation Survey](https://github.com/JATOS/JATOS_examples/raw/master/examples/self_regulation_survey.zip)
@@ -119,6 +121,8 @@ This classical arcade game is an example for a game made with the Phaser framewo
 ## Perceptual Metacognition (using jsPsych)
 
 This is a standard visual metacognition task. It is uses the **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)) and is taken from [expfactory.github.io](http://expfactory.github.io/).
+
+[[images/Screenshot_perceptional_metacognition_stumili.png|height=300px]]
 
 **Needs JATOS version 2.1.7 or newer**
 
