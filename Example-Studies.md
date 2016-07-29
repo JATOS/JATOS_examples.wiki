@@ -121,7 +121,7 @@ Example how to use interact.js (http://interactjs.io/) to achieve draggable elem
 
 Let members of a group study talk to each other: Here is a chat example.
 
-[[/JATOS/JATOS_examples/wiki/images/Screenshot_chat.png|height=300]]
+[[images/Screenshot_chat.png|height=300px]]
 
 **Needs JATOS version 2.1.12 or newer**
 
@@ -131,7 +131,7 @@ Let members of a group study talk to each other: Here is a chat example.
 
 This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/wiki/Prisoner%27s_dilemma) to show the group study feature of JATOS where two workers interact with each other in the same study run.
 
-<img src="https://github.com/JATOS/JATOS_examples/raw/master/screenshots/Screenshot_prisonersDilemma.png" align="right" height="300">
+[[images/Screenshot_prisonersDilemma.png|height=300px]]
 
 **Needs JATOS version 2.1.1 or newer**
 
@@ -141,7 +141,7 @@ This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/w
 
 This is a variant of the [Snake game](https://en.wikipedia.org/wiki/Snake_(video_game)) in which one can play against several other players to show the group study feature of JATOS where several workers interact with each other in the same study run.
 
-<img src="https://github.com/JATOS/JATOS_examples/raw/master/screenshots/Screenshot_snakeGame.png" align="right" height="300">
+[[images/Screenshot_snakeGame.png|height=300px]]
 
 **Needs JATOS version 2.1.3 or newer**
 
