@@ -31,7 +31,7 @@ Shows some of the basic features of JATOS. The perfect place to start with JATOS
 Standard Go- / No-Go experiment.
 This study illustrates the compatibility between JATOS and the excellent **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)). With jsPsych one can program the actual experiment while JATOS cares for the server-side.
 
-[[images/Screeshot_gonogo.png|height=300px]]
+[[images/Screenshot_gonogo.png|height=300px]]
 
 **Needs JATOS version 1.1.11 or newer**
 
