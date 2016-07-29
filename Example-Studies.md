@@ -20,14 +20,18 @@ Everything starts with a Hello World!
 
 Shows some of the basic features of JATOS. The perfect place to start with JATOS.
 
-[Download Basic Example study](https://github.com/JATOS/JATOS_examples/raw/master/examples/basic_example_study.zip)
+[[images/Screenshot_basicExample.png|height=300px]]
 
 **Needs JATOS version 2.1.6 or newer**
+
+[Download Basic Example study](https://github.com/JATOS/JATOS_examples/raw/master/examples/basic_example_study.zip)
 
 ## Go- / No-Go Task with jsPsych
 
 Standard Go- / No-Go experiment.
 This study illustrates the compatibility between JATOS and the excellent **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)). With jsPsych one can program the actual experiment while JATOS cares for the server-side.
+
+[[images/Screenshot_gonogo.png|height=300px]]
 
 **Needs JATOS version 1.1.11 or newer**
 
@@ -38,6 +42,8 @@ This study illustrates the compatibility between JATOS and the excellent **jsPsy
 Taken from [http://www.factorsdb.org/](http://www.factorsdb.org/) using **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/))
 > In a lexical decision task, participants classify whether a string of letters is a word or a nonword. This version is based on one of the earliest lexical decision tasks, reported in Rubenstein, Garfield, & Millikan, 1970. The experiment tests response time for high and low frequency English words.
 
+[[images/Screenshot_lexicalDecision_word.png|height=300px]]
+
 **Needs JATOS version 1.1.11 or newer**
 
 [Download Lexical Decision](https://github.com/JATOS/JATOS_examples/raw/master/examples/lexical_decision_(using_jspsych).zip)
@@ -46,11 +52,15 @@ Taken from [http://www.factorsdb.org/](http://www.factorsdb.org/) using **jsPsyc
 
 The Basic example study has simple text and is visually not very attractive. With [jQuery UI](https://jqueryui.com/) it's quite simple to add common (and pretty!) GUI elements to your study, like a date picker, a sortable list or a slider.
 
+[[images/Screenshot_jqueryuiExample_personalData.png|height=300px]]
+
 [Download jQuery UI Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/jquery_ui_example_study.zip)
 
 ## Video Example
 
 Shows how to embed a video with HTML 5 by using the browsers video player, YouTube, or the [video.js](http://www.videojs.com/) JavaScript library.
+
+[[images/Screenshot_videoExample2.png|height=300px]]
 
 **Needs JATOS version 1.1.11 or newer**
 
@@ -60,6 +70,8 @@ Shows how to embed a video with HTML 5 by using the browsers video player, YouTu
 
 This addictive game is created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer. The original game is published under the MIT licence. The source code can be found in [GitHub](https://github.com/gabrielecirulli/2048). 
 
+[[images/Screenshot_2048Game.png|height=300px]]
+
 **Needs JATOS version 1.1.11 or newer**
 
 [Download 2048 game](https://github.com/JATOS/JATOS_examples/raw/master/examples/2048.zip)
@@ -67,6 +79,8 @@ This addictive game is created by Gabriele Cirulli. Based on 1024 by Veewo Studi
 ## Data Visualization Example (with Highcharts)
 
 An example of a (slightly different) use of JATOS. Here, we're not collecting participants' data. We're just using JATOS as a regular server to display an HTML page. In this case, the page uses the [Highcharts library](http://www.highcharts.com/) to  display the results from a questionnaire that we ran online in JATOS. After importing the study in your localhost, you can access it directly by going to `localhost:9000/study_assets/DataHistogram_example/plotHistogram.html`, -as many times as you want and without the restrictions normally imposed by JATOS to prevent repeated participation.
+
+[[images/Screenshot_dataDisplay_scatter.png|height=300px]]
 
 **Needs JATOS version 1.1.11 or newer**
 
@@ -77,6 +91,8 @@ An example of a (slightly different) use of JATOS. Here, we're not collecting pa
 This is a study using **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)) taken from [expfactory.github.io](http://expfactory.github.io/). It's another example for how easy it is to use JATOS as a backend for jsPsych. 
 
 > In this task, you will participate in a fishing tournament. During this tournament you will play a fishing game for multiple rounds. Each round, you will see a lake which has many fish in it. Your goal is to catch as many fish as possible.
+
+[[images/Screenshot_anglingTask.png|height=300px]]
 
 **Needs JATOS version 2.1.7 or newer**
 
@@ -94,6 +110,8 @@ This is an example for standard questionnaire as done by [expfactory.github.io](
 
 This classical arcade game is an example for a game made with the Phaser framework ([phaser.io](http://phaser.io/)). It is taken from their examples at [github.com/photonstorm/phaser-examples](https://github.com/photonstorm/phaser-examples).
 
+[[images/Screenshot_spaceInvaders.png|height=300px]]
+
 **Needs JATOS version 2.1.7 or newer**
 
 [Download Invaders Game](https://github.com/JATOS/JATOS_examples/raw/master/examples/invaders_with_phaser.zip)
@@ -110,6 +128,8 @@ This is a standard visual metacognition task. It is uses the **jsPsych** library
 
 Example how to use interact.js (http://interactjs.io/) to achieve draggable elements (drag & drop).
 
+[[images/Screenshot_potatoCompass.png|height=300px]]
+
 **Needs JATOS version 2.1.7 or newer**
 
 [Download Poatato Compass Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/potato_compass.zip)
@@ -121,6 +141,8 @@ Example how to use interact.js (http://interactjs.io/) to achieve draggable elem
 
 Let members of a group study talk to each other: Here is a chat example.
 
+[[images/Screenshot_chat.png|height=300px]]
+
 **Needs JATOS version 2.1.12 or newer**
 
 [Download Group Chat example](https://github.com/JATOS/JATOS_examples/raw/master/examples/group_chat.zip)
@@ -129,6 +151,8 @@ Let members of a group study talk to each other: Here is a chat example.
 
 This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/wiki/Prisoner%27s_dilemma) to show the group study feature of JATOS where two workers interact with each other in the same study run.
 
+[[images/Screenshot_prisonersDilemma.png|height=300px]]
+
 **Needs JATOS version 2.1.1 or newer**
 
 [Download Prisoner's Dilemma example](https://github.com/JATOS/JATOS_examples/raw/master/examples/prisoner's_dilemma.zip)
@@ -136,6 +160,8 @@ This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/w
 ## Snake
 
 This is a variant of the [Snake game](https://en.wikipedia.org/wiki/Snake_(video_game)) in which one can play against several other players to show the group study feature of JATOS where several workers interact with each other in the same study run.
+
+[[images/Screenshot_snakeGame.png|height=300px]]
 
 **Needs JATOS version 2.1.3 or newer**
 
