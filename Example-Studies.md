@@ -14,8 +14,6 @@ You can easily import/export study in JATOS. There is an 'Import Study' button i
 
 Everything starts with a Hello World!
 
-[[images/Screeshot_helloWorld.png|height=300px]]
-
 [Download Hello World example](https://github.com/JATOS/JATOS_examples/raw/master/examples/hello_world.zip).
 
 ## Basic Example
