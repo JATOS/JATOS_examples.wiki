@@ -16,16 +16,6 @@ Everything starts with a Hello World!
 
 [Download Hello World example](https://github.com/JATOS/JATOS_examples/raw/master/examples/hello_world.zip).
 
-## Basic Example
-
-Shows some of the basic features of JATOS. The perfect place to start with JATOS.
-
-[[images/Screenshot_basicExample.png|height=300px]]
-
-**Needs JATOS version 2.1.6 or newer**
-
-[Download Basic Example study](https://github.com/JATOS/JATOS_examples/raw/master/examples/basic_example_study.zip)
-
 ## Go- / No-Go Task with jsPsych
 
 Standard Go- / No-Go experiment.
