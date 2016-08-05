@@ -118,7 +118,7 @@ This is a standard visual metacognition task. It is uses the **jsPsych** library
 
 [Download Perceptual Metacognition Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/perceptual_metacognition_(jatosified).zip)
 
-## Poatato Compass (using interact.js)
+## Potato Compass (using interact.js)
 
 Example how to use interact.js (http://interactjs.io/) to achieve draggable elements (drag & drop).
 
@@ -126,7 +126,7 @@ Example how to use interact.js (http://interactjs.io/) to achieve draggable elem
 
 **Needs JATOS version 2.1.7 or newer**
 
-[Download Poatato Compass Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/potato_compass.zip)
+[Download Potato Compass Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/potato_compass.zip)
 
 
 # Group Study Examples
