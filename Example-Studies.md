@@ -34,7 +34,7 @@ Taken from [http://www.factorsdb.org/](http://www.factorsdb.org/) using **jsPsyc
 
 [[images/Screenshot_lexicalDecision_word.png|height=300px]]
 
-**Needs JATOS version 1.1.11 or newer**
+**Needs JATOS version 2.1.7 or newer**
 
 [Download Lexical Decision](https://github.com/JATOS/JATOS_examples/raw/master/examples/lexical_decision_(using_jspsych).zip)
 
