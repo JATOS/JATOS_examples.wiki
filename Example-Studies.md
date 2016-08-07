@@ -23,7 +23,7 @@ This study illustrates the compatibility between JATOS and the excellent **jsPsy
 
 [[images/Screenshot_gonogo.png|height=300px]]
 
-**Needs JATOS version 1.1.11 or newer**
+**Needs JATOS version 2.1.7 or newer**
 
 [Download Go-/No-Go Task](https://github.com/JATOS/JATOS_examples/raw/master/examples/go-nogo_task_(using_jspsych).zip)
 
