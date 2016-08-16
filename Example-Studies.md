@@ -128,6 +128,17 @@ Example how to use interact.js (http://interactjs.io/) to achieve draggable elem
 
 [Download Potato Compass Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/potato_compass.zip)
 
+## Consent Form
+
+Simple example of a consent form with text and buttons 'I agree' and 'Cancel'.
+
+[[images/Screenshot_consent_form.png|height=300px]]
+
+**Needs JATOS version 2.1.7 or newer**
+
+[Download Consent Form](https://github.com/JATOS/JATOS_examples/raw/master/examples/consent_form.zip)
+
+
 
 # Group Study Examples
 
