@@ -16,25 +16,25 @@ Everything starts with a Hello World!
 
 [Download Hello World example](https://github.com/JATOS/JATOS_examples/raw/master/examples/hello_world.zip).
 
-## Go- / No-Go Task with jsPsych
+## Go- / No-Go Task (with jsPsych 5.0.3)
 
 Standard Go- / No-Go experiment.
 This study illustrates the compatibility between JATOS and the excellent **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)). With jsPsych one can program the actual experiment while JATOS cares for the server-side.
 
 [[images/Screenshot_gonogo.png|height=300px]]
 
-**Needs JATOS version 1.1.11 or newer**
+**Needs JATOS version 2.1.7 or newer**
 
 [Download Go-/No-Go Task](https://github.com/JATOS/JATOS_examples/raw/master/examples/go-nogo_task_(using_jspsych).zip)
 
-## Lexical Decision (with jsPsych)
+## Lexical Decision (with jsPsych 5.0.3)
 
 Taken from [http://www.factorsdb.org/](http://www.factorsdb.org/) using **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/))
 > In a lexical decision task, participants classify whether a string of letters is a word or a nonword. This version is based on one of the earliest lexical decision tasks, reported in Rubenstein, Garfield, & Millikan, 1970. The experiment tests response time for high and low frequency English words.
 
 [[images/Screenshot_lexicalDecision_word.png|height=300px]]
 
-**Needs JATOS version 1.1.11 or newer**
+**Needs JATOS version 2.1.7 or newer**
 
 [Download Lexical Decision](https://github.com/JATOS/JATOS_examples/raw/master/examples/lexical_decision_(using_jspsych).zip)
 
@@ -127,6 +127,17 @@ Example how to use interact.js (http://interactjs.io/) to achieve draggable elem
 **Needs JATOS version 2.1.7 or newer**
 
 [Download Potato Compass Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/potato_compass.zip)
+
+## Consent Form
+
+Simple example of a consent form with text and buttons 'I agree' and 'Cancel'.
+
+[[images/Screenshot_consent_form.png|height=300px]]
+
+**Needs JATOS version 2.1.7 or newer**
+
+[Download Consent Form](https://github.com/JATOS/JATOS_examples/raw/master/examples/consent_form.zip)
+
 
 
 # Group Study Examples
