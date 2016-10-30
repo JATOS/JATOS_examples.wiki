@@ -138,6 +138,16 @@ Simple example of a consent form with text and buttons 'I agree' and 'Cancel'.
 
 [Download Consent Form](https://github.com/JATOS/JATOS_examples/raw/master/examples/consent_form.zip)
 
+## Results in CSV Format Example
+
+Simple example of how to store results in CSV format
+
+[[images/Screenshot_csv_example.png|height=300px]]
+
+**Needs JATOS version 2.1.7 or newer**
+
+[Download Results as CSV Example](https://github.com/JATOS/JATOS_examples/raw/master/examples/results_as_csv_example.zip)
+
 
 
 # Group Study Examples
