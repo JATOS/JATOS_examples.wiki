@@ -8,7 +8,7 @@ These examples here are mainly a showcase for what JATOS can do for you while yo
 
 You can easily import/export study in JATOS. There is an 'Import Study' button in the header of each page and each study has an 'Export Study' button hidden under the 'More' button.
 
-<b>If you have trouble downloading a study check [this troubleshooting tip](https://github.com/JATOS/JATOS/wiki/Troubleshooting#export-study-not-downloading-a-zip-in-safari-browsers)  (common in Safari browsers).</b>
+<b>If you have trouble downloading a study (common in Safari browsers) check [this troubleshooting tip](https://github.com/JATOS/JATOS/wiki/Troubleshooting#export-study-not-downloading-a-zip-in-safari-browsers).</b>
 
 ## Hello World Example
 
