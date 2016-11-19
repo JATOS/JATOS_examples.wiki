@@ -8,7 +8,7 @@ These examples here are mainly a showcase for what JATOS can do for you while yo
 
 You can easily import/export study in JATOS. There is an 'Import Study' button in the header of each page and each study has an 'Export Study' button hidden under the 'More' button.
 
-<b>If you have trouble exporting a study and are using Safari, check [this troubleshooting tip](https://github.com/JATOS/JATOS/wiki/Troubleshooting#export-study-not-downloading-a-zip-in-safari-browsers).</b>
+<b>If you have trouble downloading a study (common in Safari browsers) check [this troubleshooting tip](https://github.com/JATOS/JATOS/wiki/Troubleshooting#export-study-not-downloading-a-zip-in-safari-browsers).</b>
 
 ## Hello World Example
 
@@ -128,7 +128,7 @@ Example how to use interact.js (http://interactjs.io/) to achieve draggable elem
 
 [Download Potato Compass Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/potato_compass.zip)
 
-## Consent Form
+## Simple Consent Form
 
 Simple example of a consent form with text and buttons 'I agree' and 'Cancel'.
 
@@ -137,6 +137,26 @@ Simple example of a consent form with text and buttons 'I agree' and 'Cancel'.
 **Needs JATOS version 2.1.7 or newer**
 
 [Download Consent Form](https://github.com/JATOS/JATOS_examples/raw/master/examples/consent_form.zip)
+
+## Preview Showcase (Introduction with Consent)
+
+This example just has an introduction component that includes a consent text. With pressing the start button the worker gives his consent. This is also a good showcase for the [JATOS' preview feature](https://github.com/JATOS/JATOS/wiki/Worker-Types#preview-links).
+
+[[images/Screenshot_preview_showcase.png|height=300px]]
+
+**Needs JATOS version 2.1.7 or newer**
+
+[Download Preview Showcase (Introduction with Consent)](https://github.com/JATOS/JATOS_examples/raw/master/examples/preview_showcase_(introduction_with_consent).zip)
+
+## Results in CSV Format Example
+
+Simple example of how to store results in CSV format
+
+[[images/Screenshot_csv_example.png|height=300px]]
+
+**Needs JATOS version 2.1.7 or newer**
+
+[Download Results as CSV Example](https://github.com/JATOS/JATOS_examples/raw/master/examples/results_as_csv_example.zip)
 
 
 
