@@ -146,7 +146,7 @@ This example just has an introduction component that includes a consent text. Wi
 
 **Needs JATOS version 2.1.7 or newer**
 
-[Download Consent Form](https://github.com/JATOS/JATOS_examples/raw/master/examples/preview_showcase_(introduction_with_consent).zip)
+[Download Preview Showcase (Introduction with Consent)](https://github.com/JATOS/JATOS_examples/raw/master/examples/preview_showcase_(introduction_with_consent).zip)
 
 ## Results in CSV Format Example
 
