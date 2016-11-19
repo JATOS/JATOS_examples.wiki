@@ -142,7 +142,7 @@ Simple example of a consent form with text and buttons 'I agree' and 'Cancel'.
 
 This example just has an introduction component that includes a consent text. With pressing the start button the worker gives his consent. This is also a good showcase for the [JATOS' preview feature](https://github.com/JATOS/JATOS/wiki/Worker-Types#preview-links).
 
-[[images/Screenshot_consent_form.png|height=300px]]
+[[images/Screenshot_preview_showcase.png|height=300px]]
 
 **Needs JATOS version 2.1.7 or newer**
 
