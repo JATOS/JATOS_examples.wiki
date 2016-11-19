@@ -128,7 +128,7 @@ Example how to use interact.js (http://interactjs.io/) to achieve draggable elem
 
 [Download Potato Compass Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/potato_compass.zip)
 
-## Consent Form
+## Simple Consent Form
 
 Simple example of a consent form with text and buttons 'I agree' and 'Cancel'.
 
@@ -137,6 +137,16 @@ Simple example of a consent form with text and buttons 'I agree' and 'Cancel'.
 **Needs JATOS version 2.1.7 or newer**
 
 [Download Consent Form](https://github.com/JATOS/JATOS_examples/raw/master/examples/consent_form.zip)
+
+## Preview Showcase (Introduction with Consent)
+
+This example just has an introduction component that includes a consent text. With pressing the start button the worker gives his consent. This is also a good showcase for the [JATOS' preview feature](https://github.com/JATOS/JATOS/wiki/Worker-Types#preview-links).
+
+[[images/Screenshot_consent_form.png|height=300px]]
+
+**Needs JATOS version 2.1.7 or newer**
+
+[Download Consent Form](https://github.com/JATOS/JATOS_examples/raw/master/examples/preview_showcase_(introduction_with_consent).zip)
 
 ## Results in CSV Format Example
 
